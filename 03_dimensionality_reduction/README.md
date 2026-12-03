@@ -40,7 +40,7 @@
 ## Практика
 
 Ноутбук: [dimensionality_reduction.ipynb](dimensionality_reduction.ipynb)
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Zottentonio/technological_practice/blob/main/03_dimensionality_reduction/dimensionality_reduction.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DGalk/technological_practice/blob/main/03_dimensionality_reduction/dimensionality_reduction.ipynb)
 
 Данные — набор рукописных цифр **Digits** из scikit-learn: 1 797 изображений 8×8 пикселей, то есть 64 признака на объект. Мы сожмём 64 признака до двух тремя методами и сравним результаты.
 
