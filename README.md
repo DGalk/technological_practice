@@ -58,9 +58,9 @@
 | № | Раздел | Теория | Практика |
 | --- | --- | --- | --- |
 | 1 | Технологический стек: Python и Jupyter | [Читать](01_setup/README.md) | — |
-| 2 | Bootstrap-моделирование | [Читать](02_bootstrap/README.md) | [Ноутбук](02_bootstrap/bootstrap_cookie_cats.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Zottentonio/technological_practice/blob/main/02_bootstrap/bootstrap_cookie_cats.ipynb) |
-| 3 | Понижение размерности данных | [Читать](03_dimensionality_reduction/README.md) | [Ноутбук](03_dimensionality_reduction/dimensionality_reduction.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Zottentonio/technological_practice/blob/main/03_dimensionality_reduction/dimensionality_reduction.ipynb) |
-| 4 | Кластеризация данных | [Читать](04_clustering/README.md) | [Ноутбук](04_clustering/clustering.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Zottentonio/technological_practice/blob/main/04_clustering/clustering.ipynb) |
+| 2 | Bootstrap-моделирование | [Читать](02_bootstrap/README.md) | [Ноутбук](02_bootstrap/bootstrap_cookie_cats.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DGalk/technological_practice/blob/main/02_bootstrap/bootstrap_cookie_cats.ipynb) |
+| 3 | Понижение размерности данных | [Читать](03_dimensionality_reduction/README.md) | [Ноутбук](03_dimensionality_reduction/dimensionality_reduction.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DGalk/technological_practice/blob/main/03_dimensionality_reduction/dimensionality_reduction.ipynb) |
+| 4 | Кластеризация данных | [Читать](04_clustering/README.md) | [Ноутбук](04_clustering/clustering.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DGalk/technological_practice/blob/main/04_clustering/clustering.ipynb) |
 | 5 | Отчёт по практике: требования и критерии оценки | [Читать](05_report/README.md) | — |
 
 Разделы проходятся по порядку. В каждом разделе сначала прочитайте теорию, затем выполните учебный ноутбук и повторите анализ на данных своей ВКР.
@@ -72,7 +72,7 @@
 **Вариант 2 — на своём компьютере.** Установите среду по инструкции из [раздела 1](01_setup/README.md), затем скачайте репозиторий: зелёная кнопка **Code → Download ZIP** на этой странице или командой
 
 ```bash
-git clone https://github.com/Zottentonio/technological_practice.git
+git clone https://github.com/DGalk/technological_practice.git
 ```
 
 ## Сдача отчёта
