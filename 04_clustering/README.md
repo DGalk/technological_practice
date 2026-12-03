@@ -30,7 +30,7 @@
 ## Практика
 
 Ноутбук: [clustering.ipynb](clustering.ipynb)
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Zottentonio/technological_practice/blob/main/04_clustering/clustering.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DGalk/technological_practice/blob/main/04_clustering/clustering.ipynb)
 
 Ноутбук состоит из двух частей:
 
