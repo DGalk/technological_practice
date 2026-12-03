@@ -61,7 +61,7 @@
 ## Практика
 
 Ноутбук: [bootstrap_cookie_cats.ipynb](bootstrap_cookie_cats.ipynb)
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Zottentonio/technological_practice/blob/main/02_bootstrap/bootstrap_cookie_cats.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DGalk/technological_practice/blob/main/02_bootstrap/bootstrap_cookie_cats.ipynb)
 
 **Пример задачи.** У вас есть мобильная игра-головоломка Cookie Cats. По мере прохождения уровней игроки время от времени упираются в «ворота»: нужно подождать или сделать внутриигровую покупку, чтобы играть дальше. Изначально первые ворота стояли на 30-м уровне. Мы провели A/B-тест, в котором перенесли их на 40-й уровень, и оценим, как это повлияло на удержание игроков.
 
